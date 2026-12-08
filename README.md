@@ -21,3 +21,5 @@ Solution().twoSum([2, 7, 11, 15], 9)  # Returns [0, 1]
 
 The file contains the `Solution` class for submission to the coding platform;
 it does not run an example when executed directly.
+
+Hey this is the manual update of readme i am doing.`
