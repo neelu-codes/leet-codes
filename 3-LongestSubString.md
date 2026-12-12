@@ -1,0 +1,4 @@
+Here a we are given a set where we need to retrieve the substring in a set where we need to extract the longest substring in a set which has a no repeating characters.
+ we use a two pointer methods where we access the set elements from left and create a sliding window where right pointer access elements to right.
+When we get a substring where right element is present already in the set.
+Remove the left element from the window until right element match is not found then add the right element to the window and then return maximum length of the substring occurred or right-left+1(+1 because of 0 based indexing). Iterate this whole logic in for loop.
